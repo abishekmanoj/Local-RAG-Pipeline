@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Jupyter/editor artifacts
+.ipynb_checkpoints/
+
+# Generated RAG artifacts
+text_chunks_and_embeddings_df.csv
+*.faiss
+*.npy
+*.npz
+
+# Model/cache artifacts
+models/
+.cache/
+huggingface/
+
+# OS files
+.DS_Store
+Thumbs.db
+
